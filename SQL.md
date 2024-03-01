@@ -1,9 +1,11 @@
 ## Stored proc
 
 ## de-activate indexes 
+```sql
 ALTER INDEX idx_BlendRank ON dbo.BlendRank DISABLE
 ALTER INDEX idx_BlendRank on dbo.BlendRank REBUILD
 end
+```
 
 to review:
 ```sql
