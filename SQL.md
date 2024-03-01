@@ -17,3 +17,11 @@ by using Edit -> Intellisense -> Refresh Local Cache
 
 ## Index Views
 Require WITH SCHEMABINDING and dbo. before table names
+
+
+## INDEXES
+Définition (maths): un index est une structure de données redondante organisée de manière à accélérer certaines recherches
+
+```sql
+CREATE CLUSTERED COLUMNSTORE INDEX idx_TrialEvent on dbo.TrialEvent
+```
