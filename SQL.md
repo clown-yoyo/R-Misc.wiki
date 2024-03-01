@@ -25,3 +25,11 @@ Définition (maths): un index est une structure de données redondante organisé
 ```sql
 CREATE CLUSTERED COLUMNSTORE INDEX idx_TrialEvent on dbo.TrialEvent
 ```
+
+## PIVOT
+```sql
+Select ClientCode, HazardBasinName, [AIR], [RQE], [RMS], [ICM]
+FROM (select ) as p
+PIVOT (max(ClientLossRank) FOR SoftwareCode in ([AIR], [RQE], [RMS], [ICM])) as pvt
+```
+
